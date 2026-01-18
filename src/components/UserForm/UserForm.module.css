@@ -1,0 +1,43 @@
+.form {
+  padding: 16px;
+   border-radius: 6px;
+    width: 400px;
+    background-color: #dadfe4;
+
+}
+
+.title {
+  margin-bottom: 12px;
+  text-align: center;
+  font-size: 28px;
+}
+
+.field {
+  margin-bottom: 12px;
+}
+
+.label {
+  display: block;
+  margin-bottom: 4px;
+  font-weight: 600;
+}
+
+.input {
+  width: 100%;
+  padding: 8px;
+  box-sizing: border-box;
+}
+
+.button {
+  width: 100%;
+  padding: 10px;
+  background-color:  #3e474f;
+  color: rgb(0, 0, 0);
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.button:hover {
+  background-color:  #6a6c6e;
+}
